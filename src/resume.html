@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasad B - Resume</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .header h2 {
+            margin: 5px 0;
+            font-size: 18px;
+            font-weight: normal;
+            color: #555;
+        }
+        .contact-info {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 3px;
+            margin-bottom: 10px;
+            color: #000;
+        }
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+        .job-sub {
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        .project-title {
+            font-weight: bold;
+            margin-top: 10px;
+            margin-bottom: 3px;
+        }
+        ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 3px;
+            font-size: 14px;
+        }
+        p {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        
+        /* Print Styles to ensure PDF looks good */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+            }
+            .section {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Prasad B</h1>
+        <h2>ReactJS Developer</h2>
+        <div class="contact-info">
+            Bengaluru, India | 7013224805 | prasadbalam21@gmail.com
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Professional Summary</div>
+        <p>Proactive Software Engineer with 4.6+ years of experience in ReactJS and Redux, specializing in responsive, high-quality web applications within Agile environments. Expert in designing innovative front-end solutions that optimize user experience and facilitate seamless cross-functional collaboration to drive business goals. Proficient in implementing comprehensive automated testing strategies including unit, integration, and regression to ensure robust, bug-free software delivery.</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Work Experience</div>
+        <div class="job-header">
+            <span>ReactJS Developer</span>
+            <span>June 2021 – Present</span>
+        </div>
+        <div class="job-sub">Capgemini</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Projects</div>
+        
+        <div class="project-title">1. E-Commerce Platform</div>
+        <ul>
+            <li>Designed and implemented a scalable e-commerce platform with end-to-end features including product catalog management, checkout flows, order tracking, and secure payment gateway integration.</li>
+            <li>Implemented state management using Redux/Context API to handle cart, product listings, user authentication, and order flow efficiently.</li>
+            <li>Integrated REST APIs for products, cart, checkout, and user modules using Axios, ensuring seamless data flow and responsive UI updates.</li>
+            <li>Optimized page load performance using lazy loading, memoization (useMemo, useCallback), code splitting, and caching strategies.</li>
+            <li>Improved user experience by building responsive, mobile-first layouts and ensuring cross-browser compatibility.</li>
+            <li>Enhanced security by handling token-based authentication (JWT), secure storage practices, and protected routes using React Router.</li>
+            <li>Implemented search, sorting, filtering, and pagination features for large product datasets.</li>
+            <li>Collaborated with backend teams to debug API issues and improve response efficiency.</li>
+            <li>Developed reusable UI patterns and custom hooks to improve code maintainability and reduce duplication.</li>
+        </ul>
+
+        <div class="project-title">2. Health Care Platform</div>
+        <ul>
+            <li>Created a hospital care platform to track health records, doctor details, and surgeries, focusing on improving usability and accessibility.</li>
+            <li>Implemented code-splitting and lazy loading using React.Lazy and Suspense to reduce initial bundle size and improve load performance.</li>
+            <li>Optimized API calls with memoization (useMemo / useCallback) and effective state management to minimize unnecessary re-renders.</li>
+            <li>Improved rendering performance by leveraging React’s Virtual DOM efficiently and avoiding expensive computations inside components.</li>
+            <li>Enhanced app performance using debounced search, throttling, and optimized data fetching strategies.</li>
+            <li>Used browser caching, localStorage/sessionStorage, and HTTP caching headers to speed up repeated visits and API responses.</li>
+            <li>Implemented error boundaries and fallback UI components to ensure application stability and smooth user experience.</li>
+        </ul>
+
+        <div class="project-title">3. Raymond Finance Project</div>
+        <ul>
+            <li>Developed and maintained secure, scalable Single Page Applications (SPAs) for financial workflows such as investment planning, portfolio tracking, and client management using React.js.</li>
+            <li>Collaborated with business analysts and financial advisors to gather requirements, translate them into technical specifications, and deliver user-centric UI solutions.</li>
+            <li>Integrated frontend modules with backend financial services using REST APIs, implemented role-based access, and ensured secure handling of sensitive financial data.</li>
+            <li>Optimized application performance through lazy loading, React.memo, caching, and code-splitting to enhance the experience for high-volume users.</li>
+            <li>Built reusable UI components and implemented form validations, accessibility standards (ARIA), and cross-browser compatibility.</li>
+            <li>Implemented error boundaries, logging, and monitoring to ensure reliability and traceability in financial workflows.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Notable Achievements</div>
+        <ul>
+            <li>Designed and implemented a scalable e-commerce platform with end-to-end features including product catalog management, checkout flows, order tracking, and secure payment gateway integration.</li>
+            <li>Developed and maintained secure, scalable Single Page Applications (SPAs) for financial workflows such as investment planning, portfolio tracking, and client management.</li>
+            <li>Created a hospital care platform to track health records, doctor details, and surgeries, focusing on improving usability and accessibility.</li>
+            <li>Optimized page load performance using lazy loading, memoization, code splitting, and caching strategies.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <ul>
+            <li><strong>Languages/Core:</strong> ReactJS, JavaScript (ES6), HTML5, CSS3, TypeScript, Redux.</li>
+            <li><strong>Libraries & Tools:</strong> Material-UI, Bootstrap, Axios, Fetch, Jest, React Testing Library, Git, Bitbucket, JIRA.</li>
+            <li><strong>Architecture:</strong> RESTful APIs, Single Page Applications (SPAs).</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <p><strong>BSc (Computer Science)</strong> | SK University</p>
+    </div>
+
+</body>
+</html>
+
